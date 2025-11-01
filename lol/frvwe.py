@@ -9,3 +9,7 @@ f3
 
 print('hello')
 num=32321441
+
+def a(s):
+    print(s)
+a('hi')
